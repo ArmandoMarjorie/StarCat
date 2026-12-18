@@ -28,8 +28,8 @@ FetchContent_MakeAvailable(SFML)
 
 # Ajoutez une source à l'exécutable de ce projet.
 #add_executable(StarCat main.cpp)
-file(GLOB_RECURSE GAME_INC_FILES ${PROJECT_SOURCE_DIR}/src/Game/*.h)
-file(GLOB_RECURSE GAME_SRC_FILES ${PROJECT_SOURCE_DIR}/src/Game/*.cpp)
+file(GLOB_RECURSE GAME_INC_FILES ${PROJECT_SOURCE_DIR}/src/*.h)
+file(GLOB_RECURSE GAME_SRC_FILES ${PROJECT_SOURCE_DIR}/src/*.cpp)
 
 add_executable(Game #WIN32
 	${GAME_INC_FILES} 
